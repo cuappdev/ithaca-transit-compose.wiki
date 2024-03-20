@@ -4,6 +4,8 @@ The `NetworkApi` interface provides the structure for backend API calls (i.e. GE
 
 The `RouteRepository` singleton is the origin of all network calls to the backend. To accomplish this, `RouteRepository` interfaces with `NetworkApi`. Once `RouteRepository` retrieves data, it is emitted through Flows corresponding to the data retrieved. These Flows are accessible from the ViewModels which have a reference to the `RouteRepository` singleton.
 
+The `UserPreferencesRepository` singleton is the origin of all requests for locally stored data. This is to store favorites and preferences. `UserPreferencesRepository` uses DataStores to set and retrieve values from local storage.
+
 # ViewModels
 
 ## HomeViewModel
@@ -13,6 +15,9 @@ The `HomeViewModel` exposes `stopFlow`, the list of all stops, to its Views. The
 `HomeViewModel` also exposes `lastRouteFlow`, which holds the data from the last request to backend for possible routes.
 
 ## RouteViewModel
+TODO
+
+## FavoritesViewModel
 TODO
 
 # Views
